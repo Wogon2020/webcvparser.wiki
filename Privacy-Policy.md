@@ -1,0 +1,3 @@
+The only data collection activity by performed by the **Web CV Parser** happens when the user expressly initiates the parsing of a CV by clicking on the extension icon or through the context menu. Collected data is only sent to the Applicant Tracking System URL that the user expressly set through the options page. Web CV Parser has no home server, the only time the Web CV Parser connects to a remote server is when it sends the parsed CV data to the ATS URL set by the user as explained.
+
+Web CV Parser doesn't embed any kind of analytic hooks in its code and it doesn't accept donations or any other form of financing.
